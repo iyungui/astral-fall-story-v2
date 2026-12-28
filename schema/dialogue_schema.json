@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "astral-fall/story/dialogue_schema.json",
+  "title": "ASTRAL FALL Client Dialogue & Quest Script Schema",
+  "description": "Engine-agnostic (Unity JsonUtility / Newtonsoft.Json / Unreal / Godot friendly) canonical schema for in-game dialogue, cutscenes, barks, boss phases, choices, 3D expression/animation cues, and selective AI voice metadata.",
+  "type": "object",
+  "required": ["schema_version", "act_id", "title", "quests", "lines"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "act_id": {
+      "type": "string",
+      "enum": ["PROLOGUE", "HUB", "ACT1", "ACT2", "CODEX"]
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "quests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["quest_id", "title_ko", "region", "objectives_ko"],
+        "additionalProperties": false,
+        "properties": {
+          "quest_id": { "type": "string", "pattern": "^QST_[A-Z0-9_]+$" },
+          "title_ko": { "type": "string", "minLength": 1 },
+          "region": { "type": "string", "minLength": 1 },
+          "objectives_ko": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "entry_scene_id": { "type": "string" }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "line_id",
+          "string_key",
+          "quest_id",
+          "scene_id",
+          "trigger",
+          "player_class",
+          "speaker_id",
+          "speaker_name",
+          "delivery_mode",
+          "expression",
+          "anim",
+          "text_ko",
+          "voice_tier",
+          "voice_tone",
+          "choices",
+          "class_next",
+          "next_id",
+          "camera_sfx_note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "line_id": { "type": "string", "pattern": "^DLG_[A-Z0-9_]+$" },
+          "string_key": { "type": "string", "pattern": "^DLG_[A-Z0-9_]+$" },
+          "quest_id": { "type": "string", "pattern": "^QST_[A-Z0-9_]+$" },
+          "scene_id": { "type": "string", "pattern": "^SCN_[A-Z0-9_]+$" },
+          "trigger": {
+            "type": "string",
+            "enum": ["CUTSCENE", "DIALOGUE", "CHOICE", "BARK", "BOSS_PHASE"]
+          },
+          "player_class": {
+            "type": "string",
+            "enum": ["ALL", "CHR-SM-001", "CHR-BSK-001", "CHR-ARC-001", "CHR-RNG-001"]
+          },
+          "speaker_id": {
+            "type": "string",
+            "enum": [
+              "PLAYER_COMMON",
+              "CHR-SM-001",
+              "CHR-BSK-001",
+              "CHR-ARC-001",
+              "CHR-RNG-001",
+              "NPC-HUB-001",
+              "NPC-HUB-002",
+              "NPC-HUB-003",
+              "NPC-HUB-004",
+              "NPC-PRO-001",
+              "NPC-PRO-002",
+              "NPC-ACT1-001",
+              "NPC-ACT2-001",
+              "NPC-ACT2-002",
+              "NPC-ACT2-003",
+              "BOS-PRO-001",
+              "BOS-ACT1-001",
+              "BOS-ACT1-002",
+              "BOS-ACT2-001",
+              "BOS-ACT2-002",
+              "SYSTEM_LORE"
+            ]
+          },
+          "speaker_name": { "type": "string", "minLength": 1 },
+          "delivery_mode": {
+            "type": "string",
+            "enum": ["IN_PERSON", "COMMS_CRYSTAL", "VOICE_OVER", "BOSS_WORLD", "JOURNAL_TEXT"]
+          },
+          "expression": {
+            "type": "string",
+            "enum": ["Neutral", "Fierce", "Shout", "Hit", "CalmSmile", "BrowUp"]
+          },
+          "anim": {
+            "type": "string",
+            "enum": [
+              "Idle_Loop",
+              "Idle_FoldArms_Loop",
+              "Walk_Loop",
+              "Walk_Formal_Loop",
+              "Jog_Fwd_Loop",
+              "Sprint_Loop",
+              "Roll",
+              "Jump_Start",
+              "Interact",
+              "Consume",
+              "Hit_Knockback",
+              "Death01",
+              "Sword_Idle",
+              "Sword_Attack",
+              "Sword_Regular_Combo",
+              "Sword_Heavy_Combo",
+              "Sword_Dash",
+              "Sword_Block",
+              "Spell_Simple_Idle_Loop",
+              "Spell_Simple_Enter",
+              "Spell_Simple_Shoot",
+              "Spell_Simple_Exit",
+              "Idle_Torch_Loop",
+              "Pistol_Idle_Loop",
+              "Pistol_Aim_Neutral",
+              "Pistol_Shoot",
+              "Slide_Loop",
+              "NONE"
+            ]
+          },
+          "text_ko": { "type": "string", "minLength": 1 },
+          "voice_tier": {
+            "type": "string",
+            "enum": ["FULL", "SHORT_SFX", "NONE"]
+          },
+          "voice_tone": {
+            "type": "string",
+            "enum": [
+              "calm_weary",
+              "cold_resolve",
+              "urgent_shout",
+              "tragic_whisper",
+              "gruff_warm",
+              "quiet_sorrow",
+              "hollow_echo",
+              "none"
+            ]
+          },
+          "choices": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["choice_id", "text_ko", "next_id"],
+              "additionalProperties": false,
+              "properties": {
+                "choice_id": { "type": "string", "minLength": 1 },
+                "text_ko": { "type": "string", "minLength": 1 },
+                "next_id": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "class_next": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["player_class", "next_id"],
+              "additionalProperties": false,
+              "properties": {
+                "player_class": {
+                  "type": "string",
+                  "enum": ["CHR-SM-001", "CHR-BSK-001", "CHR-ARC-001", "CHR-RNG-001"]
+                },
+                "next_id": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "next_id": { "type": "string", "minLength": 1 },
+          "camera_sfx_note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

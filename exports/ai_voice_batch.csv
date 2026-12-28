@@ -1,0 +1,77 @@
+﻿act_id,line_id,speaker_id,speaker_name,voice_tier,voice_tone,delivery_mode,text_ko,camera_sfx_note
+PROLOGUE,DLG_PRO_01_A_001,NPC-HUB-004,리라,FULL,quiet_sorrow,IN_PERSON,빗물에 재가 섞여 있어요… 지난 1년 중 오늘 밤이 제일 불길해요.,[CAM] 빗속 불타는 잿너머 마을 어귀 원경 → 젖은 수첩을 품에 안은 파트너 리라
+PROLOGUE,DLG_PRO_01_A_003_SM,CHR-SM-001,소드마스터,FULL,cold_resolve,IN_PERSON,스승님이 남긴 도가 식고 있어. 그날 밤과 똑같은 기운이다.,[CAM] 도의 푸른 4각 별 문양이 희미하게 떨리는 클로즈업
+PROLOGUE,DLG_PRO_01_A_003_BSK,CHR-BSK-001,버서커,FULL,cold_resolve,IN_PERSON,3년 전 날 살려준 로완 아저씨가 여기 있어. 이번엔 안 늦어.,[CAM] 오른뺨 흉터와 빗물에 젖은 찢어진 붉은 망토 클로즈업
+PROLOGUE,DLG_PRO_01_A_003_ARC,CHR-ARC-001,아크메이지,FULL,calm_weary,IN_PERSON,"리라, 네가 학파에서 챙겨준 지팡이가 떨려. 내 계산이 맞았어.",[CAM] 아스트롤라베 링이 불규칙하게 회전 — 천공 학파 동문 관계 명시
+PROLOGUE,DLG_PRO_01_A_003_RNG,CHR-RNG-001,레인저,FULL,cold_resolve,IN_PERSON,달빛 숲에서 쫓던 짐승 발자국이 여기까지 이어졌어. 서두르자.,[CAM] 진흙 속 검은 발자국을 훑는 시선 샷
+PROLOGUE,DLG_PRO_01_B_001,NPC-HUB-004,리라,SHORT_SFX,urgent_shout,IN_PERSON,이쪽이에요! 애들은 대피소 뒤에 숨겼어요!,"[BARK] 대피소 철문 앞, 몸으로 문을 막고 버티는 리라"
+PROLOGUE,DLG_PRO_02_A_001,NPC-PRO-001,로완,FULL,hollow_echo,IN_PERSON,크으윽… 문은… 잠갔다… 아무도… 못 들어온다…,[CAM] 섬뜩한 1컷: 검은 수정이 왼팔과 얼굴 반쪽을 삼킨 로완. 부러진 손가락 뼈가 수정에 박힌 채 대피소 열쇠를 끝까지 쥐고 있음
+PROLOGUE,DLG_PRO_02_A_003,NPC-PRO-001,로완,FULL,tragic_whisper,IN_PERSON,…잘 왔군. 내가 아직 내 이름을 기억할 때… 네 손으로 끝내 줘.,"[BGM] 낮은 현악 정지, 빗소리만 남는 침묵 2초"
+PROLOGUE,DLG_PRO_02_A_004_SM,CHR-SM-001,소드마스터,FULL,quiet_sorrow,IN_PERSON,"…스승님도 마지막에 똑같은 말을 하셨지. 알겠다, 끝내주마.",[CAM] 검을 쥔 손이 아주 미세하게 떨리다 곧 단단히 굳어짐
+PROLOGUE,DLG_PRO_02_A_004_BSK,CHR-BSK-001,버서커,FULL,urgent_shout,IN_PERSON,"3년 전에 날 살려놓고, 이번엔 또 혼자 죽겠다고?! 빌어먹을…!",[CAM] 이를 악물고 대검을 들어 올리는 버서커 클로즈업
+PROLOGUE,DLG_PRO_02_A_004_ARC,CHR-ARC-001,아크메이지,FULL,quiet_sorrow,IN_PERSON,도망치면 살 수 있었는데… 왜 그런 계산 밖의 선택을…,"[CAM] 흔들리는 아크메이지의 눈동자, 천구의가 푸르게 빛남"
+PROLOGUE,DLG_PRO_02_A_004_RNG,CHR-RNG-001,레인저,FULL,quiet_sorrow,IN_PERSON,"…약속할게. 당신이 지킨 사람들, 내가 꼭 데리고 나갈게.",[CAM] 활시위를 끝까지 당기는 레인저의 단호한 옆모습
+PROLOGUE,DLG_PRO_02_A_005,BOS-PRO-001,"잔식에 삼켜진 자경단장, 로완",SHORT_SFX,hollow_echo,BOSS_WORLD,크아아악—! 가까이… 오지 마라…!,"[BOSS_INTRO] 보스바 출력: 잔식에 삼켜진 자경단장, 로완 / [BGM] 다크 오케스트라 전투곡 개시"
+PROLOGUE,DLG_PRO_02_B_001,BOS-PRO-001,"잔식에 삼켜진 자경단장, 로완",FULL,hollow_echo,BOSS_WORLD,피해…! 내 팔이… 터진다…!,[BOSS_PHASE 2 (HP 50%)] 1% 인간 의식 잔존 — 보랏빛 직선 성광 충격파 예고선 표시
+PROLOGUE,DLG_PRO_02_C_001,BOS-PRO-001,로완,FULL,tragic_whisper,IN_PERSON,…고맙다. 하르트 녀석에겐… 난민들은 무사했다고… 전해 줘…,[CAM] 5초 여운: 수정이 흩날리며 로완의 손에서 피 묻은 인식표가 바닥에 떨어짐
+PROLOGUE,DLG_PRO_02_C_005,NPC-HUB-004,리라,FULL,quiet_sorrow,IN_PERSON,나중에 내 이름마저 잊어버리면… 그때 내가 다시 읽어줄게요.,[ITEM] '로완의 피 묻은 인식표' 획득 → QST_PRO_03 시작
+PROLOGUE,DLG_PRO_03_A_002,NPC-HUB-004,리라,FULL,tragic_whisper,IN_PERSON,…이상해요. 저 별은 빛을 내는 게 아니라… 하늘을 삼키고 있어요.,[VFX] 지평선 너머 잿빛 왕국 성채에서 거대한 보라빛 성광 기둥이 하늘로 치솟음 / [SFX] 대지가 울리는 굉음
+HUB,DLG_HUB_01_A_001,NPC-HUB-001,하르트,FULL,calm_weary,IN_PERSON,"…로완은 죽고, 애송이 네가 살아왔군.",[CAM] 길드 책상 위 피 묻은 인식표를 내려다보는 하르트. 왼팔의 오래된 잔식 화상이 보임
+HUB,DLG_HUB_01_A_006,NPC-HUB-001,하르트,FULL,calm_weary,IN_PERSON,도시를 지킨답시고… 내 전우와 난민 마을을 통째로 버렸어.,[CAM] 인식표를 천천히 가슴 주머니에 넣는 하르트
+HUB,DLG_HUB_01_B_002,NPC-HUB-001,하르트,FULL,gruff_warm,IN_PERSON,혼자 가도 된다. 다만 등이 시릴 땐 고집 부리지 말고 동료를 불러.,[CAM] 솔로 가능 / 협동 권장 원칙을 자연스럽게 전달
+HUB,DLG_HUB_02_A_004,NPC-HUB-002,브람,FULL,gruff_warm,IN_PERSON,쇠는 녹슬어도 네가 쌓은 성흔은 남아. 새 그릇에 옮겨주지.,[UI] 장비 제작·강화 및 성흔 전이(장비 계승) 메뉴 해금
+HUB,DLG_HUB_03_A_002,NPC-HUB-003,이리스,FULL,calm_weary,IN_PERSON,"별의 독기는 억지로 누르면 더 번져. 자, 쓰고… 효과는 확실해.",[UI] 회복/정화 물약 제작 및 보스 도감 해금
+HUB,DLG_HUB_03_B_002,NPC-HUB-004,리라,FULL,cold_resolve,IN_PERSON,잿빛 왕국 안개 너머로 가요. 우리가 막아야 할 첫 번째 별이에요.,[UI] 월드맵 해금 → Act 1(잿빛 왕국) 진입 가능
+ACT1,DLG_ACT1_01_C_002,NPC-ACT1-001,카일,FULL,quiet_sorrow,IN_PERSON,"저 기사들, 우릴 증오하는 게 아니에요. 그냥… 400년째 보초를 서고 있어요.",[CAM] 안개 너머 멀리서 빈 갑옷 기사가 묵묵히 순찰하는 실루엣
+ACT1,DLG_ACT1_02_B_002,NPC-HUB-004,리라,FULL,quiet_sorrow,COMMS_CRYSTAL,"…사랑하는 사람 목소리가 지워지는 걸 알면서도, 성벽에 남은 거예요.",[QUEST] QST_ACT1_02 완료 → QST_ACT1_03(성문 앞의 400년) 시작
+ACT1,DLG_ACT1_03_A_001,BOS-ACT1-001,"수문장 기사, 바렌",FULL,hollow_echo,BOSS_WORLD,"제1기사대 1번, 답하라… 2번… 답하라… 전원, 무사한가.",[CAM] 안개 속 닫힌 성문 앞에서 텅 빈 허공을 향해 아침 점호를 부르는 바렌
+ACT1,DLG_ACT1_03_B_001,BOS-ACT1-001,"수문장 기사, 바렌",SHORT_SFX,hollow_echo,BOSS_WORLD,"제1기사대, 방패벽 유지! 단 한 걸음도 물러서지 마라!",[BOSS_PHASE] 바렌 HP 50% — 아무도 없는 빈 회랑에 명령을 내리며 방패 충격파 3연타
+ACT1,DLG_ACT1_03_C_001,BOS-ACT1-001,"수문장 기사, 바렌",FULL,tragic_whisper,IN_PERSON,…폐하… 제1기사대 전원… 이상 없습니다… 이제… 쉬셔도…,[CAM] 무릎 꿇고 흩어지는 바렌. 뒤쪽 녹슨 외성 문이 삐걱이며 천천히 열림
+ACT1,DLG_ACT1_04_A_002,NPC-HUB-004,리라,FULL,tragic_whisper,IN_PERSON,외부에서 온 괴물이 아니었어요. 400년 전 초대 기사왕 본인이에요.,[SFX] 정적 1.5초 / 하르트의 손이 천천히 멈춤
+ACT1,DLG_ACT1_04_A_003,NPC-HUB-001,하르트,FULL,calm_weary,IN_PERSON,"…어릴 적 우러르던 기사왕이, 왕이란 이름마저 잊고 혼자 버텼단 말인가.",[CAM] 창밖 잿빛 하늘을 바라보는 하르트
+ACT1,DLG_ACT1_06_A_001,BOS-ACT1-002,"별의 타락자, 에레보스",FULL,hollow_echo,BOSS_WORLD,…하늘이… 갈라진다… 아직… 무너질 수 없다…,"[BOSS_INTRO] 무너진 옥좌 앞, 갈라진 밤하늘을 향해 부서진 방패를 들어 올린 채 서 있는 거대한 별의 타락자, 에레보스"
+ACT1,DLG_ACT1_06_A_002_SM,CHR-SM-001,소드마스터,FULL,cold_resolve,IN_PERSON,"혼자 버틴 400년인가… 그 무거운 방패, 내가 내려놓게 해주지.",[CAM] 도를 고쳐 쥐는 소드마스터 — 보스전 개시
+ACT1,DLG_ACT1_06_A_002_BSK,CHR-BSK-001,버서커,FULL,cold_resolve,IN_PERSON,"잿빛의 악몽은 여기서 끝낸다. 각오해라, 옛 왕이여!",[CAM] 붉은 망토를 휘날리며 대검을 겨누는 버서커 — 보스전 개시
+ACT1,DLG_ACT1_06_A_002_ARC,CHR-ARC-001,아크메이지,FULL,calm_weary,IN_PERSON,사람이 감당할 수 있는 빛이 아니었어요. 지금 끊어드릴게요.,[CAM] 천구의 마법진이 전개되는 아크메이지 — 보스전 개시
+ACT1,DLG_ACT1_06_A_002_RNG,CHR-RNG-001,레인저,FULL,cold_resolve,IN_PERSON,"오래도 버텼네, 기사왕. 이제 그만 눈을 감아도 돼.",[CAM] 황금 시위를 당기는 레인저 — 보스전 개시
+ACT1,DLG_ACT1_06_B_001,BOS-ACT1-002,"별의 타락자, 에레보스",FULL,hollow_echo,BOSS_WORLD,…도망쳐…! 성벽이… 무너진다…!,[BOSS_PHASE 2 (HP 50%)] 1% 인간 의식 잔존 — 전방 브레스(성광 파열) + 측후방 안전 구역(파란 원) 표시
+ACT1,DLG_ACT1_06_B_002_SM,CHR-SM-001,소드마스터,SHORT_SFX,urgent_shout,IN_PERSON,전방 성광 파열! 측후방 안전 구역으로 빠져라!,[BARK] 파티/솔로 브레스 회피 콜
+ACT1,DLG_ACT1_06_B_002_BSK,CHR-BSK-001,버서커,SHORT_SFX,urgent_shout,IN_PERSON,앞에 서면 녹는다! 옆구리로 파고들어!,[BARK] 파티/솔로 브레스 회피 콜
+ACT1,DLG_ACT1_06_B_002_ARC,CHR-ARC-001,아크메이지,SHORT_SFX,urgent_shout,IN_PERSON,임계 돌파예요! 방패 뒤 안전 구역으로 피하세요!,[BARK] 파티/솔로 브레스 회피 콜
+ACT1,DLG_ACT1_06_B_002_RNG,CHR-RNG-001,레인저,SHORT_SFX,urgent_shout,IN_PERSON,브레스 온다! 정면 비우고 뒤로 돌아!,[BARK] 파티/솔로 브레스 회피 콜
+ACT1,DLG_ACT1_06_C_001,BOS-ACT1-002,기사왕 에레보스,FULL,tragic_whisper,IN_PERSON,…하늘이… 열렸나… 내 방패가… 여기까지였군…,"[CAM] 5초 여운: 보라빛 수정 갑주가 재처럼 흩어지고, 잠시 늙은 기사의 온화한 목소리가 돌아옴"
+ACT1,DLG_ACT1_06_C_002,BOS-ACT1-002,기사왕 에레보스,FULL,tragic_whisper,IN_PERSON,지킬 백성도… 오래전 사라졌는데… 남은 건… 부탁한다…,[ITEM] '기사왕의 인장' 및 '별빛의 검 · 아스트람' 재료 드랍 / [VFX] 주인공 팔뚝까지 검은 별빛 균열 한 뼘 확산
+ACT1,DLG_ACT1_06_C_004,NPC-HUB-004,리라,FULL,quiet_sorrow,IN_PERSON,"괜찮아요, 내가 적어뒀어요. 낡은 소나무 문이었대요. …자, 돌아가요.",[CAM] 보스전 종료 후 합류한 리라가 떨리는 손으로 수첩을 펼쳐 보임
+ACT1,DLG_ACT1_06_D_002,NPC-HUB-003,이리스,FULL,urgent_shout,IN_PERSON,큰일 났어요! 달빛 숲 장막이 경계 마을까지 통째로 삼키고 있어요!,[CAM] 창백한 얼굴로 뛰어든 이리스. 은빛 손끝이 심하게 떨리고 있음
+ACT2,DLG_ACT2_01_A_002_RNG,CHR-RNG-001,레인저,FULL,quiet_sorrow,IN_PERSON,…루카의 나무 피리야. 내 동생도 저 안쪽에서… 아직 못 깨고 있어.,[CAM] 바닥에 떨어진 작은 나무 피리를 줍는 레인저. 이리스가 말없이 어깨에 손을 얹음
+ACT2,DLG_ACT2_01_B_002,NPC-ACT2-001,렌,FULL,cold_resolve,IN_PERSON,"잠들면 편해지겠지. 하지만 눈을 감는 순간, 우린 영영 깨지 못해.",[CAM] 숲 너머 거대한 푸른 세계수를 가리키는 렌
+ACT2,DLG_ACT2_03_A_001,BOS-ACT2-001,"잠든 숲의 파수꾼, 실반",FULL,hollow_echo,BOSS_WORLD,소란스럽구나… 여왕의 꿈을 깨우는 발소리는… 전부 묻겠다.,[BOSS_INTRO] 거대한 뿌리가 솟구치며 일어서는 고목 화신 실반
+ACT2,DLG_ACT2_03_B_001,BOS-ACT2-001,"잠든 숲의 파수꾼, 실반",SHORT_SFX,hollow_echo,BOSS_WORLD,숨소리도… 심장 소리도… 모두 잠들어라…,[BOSS_PHASE] 실반 HP 50% — 광역 수면 안개 확산 후 가슴 코어 노출
+ACT2,DLG_ACT2_04_A_002,NPC-HUB-003,이리스,FULL,tragic_whisper,IN_PERSON,어머니가 깨어나서… 차라리 꿈속에 두지 그랬냐고 원망하시면 어쩌지?,[CAM] 늘 나른하던 이리스의 눈가가 처음으로 붉어짐
+ACT2,DLG_ACT2_04_A_005_RNG,CHR-RNG-001,레인저,FULL,quiet_sorrow,IN_PERSON,"나도 매일 그 생각에 무서워. …그래도 같이 깨우러 가자, 이리스.",[CAM] 이리스의 은빛 손을 조용히 맞잡는 레인저
+ACT2,DLG_ACT2_05_A_002,NPC-HUB-004,리라,FULL,tragic_whisper,COMMS_CRYSTAL,"여왕님도… 에레보스처럼, 그저 백성이 무서워하지 않길 바랐네요.",[GAMEPLAY] 가시뿌리 거인·환영의 무희 돌파 → QST_ACT2_06 개방
+ACT2,DLG_ACT2_06_A_001,BOS-ACT2-002,"달빛의 여왕, 미레아",FULL,tragic_whisper,BOSS_WORLD,그만 무기를 내려놓으렴. 저 차가운 여덟 번째 하늘을 보지 않아도 돼.,"[BOSS_INTRO] 푸른 세계수 심장 아래 떠 있는 달빛의 여왕, 미레아. 적의가 아닌 애달픈 미소"
+ACT2,DLG_ACT2_06_A_002_SM,CHR-SM-001,소드마스터,FULL,cold_resolve,IN_PERSON,꿈속의 안식은 죽음과 다르지 않아. 베어 깨워주마.,[CAM] 보스전 개시
+ACT2,DLG_ACT2_06_A_002_BSK,CHR-BSK-001,버서커,FULL,cold_resolve,IN_PERSON,"피하고 눈 감으라고? 웃기지 마, 우린 깨어서 버틸 거다!",[CAM] 보스전 개시
+ACT2,DLG_ACT2_06_A_002_ARC,CHR-ARC-001,아크메이지,FULL,cold_resolve,IN_PERSON,아름다운 거짓말로 하늘을 가릴 순 없어요. 장막을 거두세요!,[CAM] 보스전 개시
+ACT2,DLG_ACT2_06_A_002_RNG,CHR-RNG-001,레인저,FULL,urgent_shout,IN_PERSON,루카가 행복할지는 동생이 정해! 네가 가둬둘 권리 없어!,[CAM] 보스전 개시
+ACT2,DLG_ACT2_06_B_001,BOS-ACT2-002,"달빛의 여왕, 미레아",FULL,tragic_whisper,BOSS_WORLD,깨어나면… 또 울어야 하잖아… 차라리 꿈속에 남아…,[BOSS_PHASE 2 (HP 50%)] 웃는 환영 분신 3체 + 눈물 흘리는 진짜 본체 1체 등장
+ACT2,DLG_ACT2_06_B_002,NPC-HUB-004,리라,SHORT_SFX,urgent_shout,COMMS_CRYSTAL,웃는 건 전부 환영이에요! 울고 있는 진짜 여왕을 쳐요!,[BARK] 본체 타격 시 그로기 유도
+ACT2,DLG_ACT2_06_C_001,BOS-ACT2-002,"달빛의 여왕, 미레아",FULL,tragic_whisper,IN_PERSON,…결국 깨어나 버렸구나. 잘 들어… 우린 왕이 아니었어…,"[CAM] 환영이 유리처럼 깨지고, 지친 작은 여인의 모습으로 쓰러지는 미레아"
+ACT2,DLG_ACT2_06_C_002,BOS-ACT2-002,"달빛의 여왕, 미레아",FULL,tragic_whisper,IN_PERSON,저 '여덟 번째 별'을 막고 있던… 일곱 개의 쐐기였을 뿐이야.,[BGM] 묵직한 피아노 단음 — 세계관 핵심 진실 최초 공개
+ACT2,DLG_ACT2_06_C_003,BOS-ACT2-002,"달빛의 여왕, 미레아",FULL,tragic_whisper,IN_PERSON,이제… 다섯 개밖에 남지 않았어. 부디… 너희는 무너지지 마…,[VFX] 미레아가 푸른 달빛 입자로 흩어지며 숲 전체의 달빛 장막이 깨짐
+ACT2,DLG_ACT2_06_D_001,NPC-ACT2-002,깨어난 마을 주민,FULL,urgent_shout,IN_PERSON,왜 날 깨웠어!! 거기선 죽은 내 아이가 살아있었단 말이야!!,"[CAM] 미디엄 다크 명장면: 장막이 깨진 경계 마을, 울부짖으며 주인공과 이리스의 옷깃을 붙잡는 깨어난 주민"
+ACT2,DLG_ACT2_06_D_003,NPC-HUB-003,이리스,FULL,quiet_sorrow,IN_PERSON,"…엄마가 한참 날 못 알아보시더니, 방금 내 이름을 부르셨어. 고마워.",[CAM] 후유증 속 희망 한 스푼 — 눈물을 닦으며 어머니의 차가운 손을 꼭 잡은 이리스
+ACT2,DLG_ACT2_06_D_004_RNG1,NPC-ACT2-003,루카,FULL,tragic_whisper,IN_PERSON,…누나…? 꿈이 너무 길었어… 숲이… 추워…,[CAM] 레인저 전용 컷신: 멍하니 떨던 동생 루카가 마침내 언니를 알아보고 손을 뻗음
+ACT2,DLG_ACT2_06_D_004_RNG2,CHR-RNG-001,레인저,FULL,quiet_sorrow,IN_PERSON,"늦어서 미안해, 루카. 이제 다시는 혼자 안 두고 갈게.",[CAM] 별자리 망토를 동생 어깨에 덮어주는 레인저
+ACT2,DLG_ACT2_06_D_006,NPC-HUB-001,하르트,FULL,cold_resolve,IN_PERSON,두 번째 쐐기가 꺼지자마자 사막이 터졌군. 다음은 황금 왕국이다.,[LAUNCH_ENDING] 1차 출시 메인 스토리 완결 + Act 3 황금 왕국 예고
+CODEX,DLG_SYS_CRAFT_001,NPC-HUB-002,브람,SHORT_SFX,gruff_warm,IN_PERSON,"성흔 전이 끝났다. 네가 쌓은 시간, 한 톨도 안 흘렸어.",[TRIGGER] 장비 성장 가치 계승(성흔 전이) 완료 시 브람 코멘트
+CODEX,DLG_SYS_BARK_SM_001,CHR-SM-001,소드마스터,SHORT_SFX,cold_resolve,IN_PERSON,자세가 무너졌군. 한 번에 끝낸다.,[BARK] 소드마스터 전투 개시
+CODEX,DLG_SYS_BARK_SM_003,CHR-SM-001,소드마스터,SHORT_SFX,quiet_sorrow,IN_PERSON,오래 버텼군. 이제 검은 내려놓아도 된다.,[BARK] 소드마스터 처치 직후
+CODEX,DLG_SYS_BARK_BSK_001,CHR-BSK-001,버서커,SHORT_SFX,cold_resolve,IN_PERSON,덩치만 커선… 다리부터 꺾으면 쓰러져.,[BARK] 버서커 전투 개시
+CODEX,DLG_SYS_BARK_BSK_003,CHR-BSK-001,버서커,SHORT_SFX,gruff_warm,IN_PERSON,휴… 다들 안 다쳤지? 그럼 이긴 거다.,[BARK] 버서커 처치 직후
+CODEX,DLG_SYS_BARK_ARC_001,CHR-ARC-001,아크메이지,SHORT_SFX,cold_resolve,IN_PERSON,성광 밀도가 임계점을 넘었어요. 지금 끊어야 해요.,[BARK] 아크메이지 전투 개시
+CODEX,DLG_SYS_BARK_ARC_003,CHR-ARC-001,아크메이지,SHORT_SFX,calm_weary,IN_PERSON,아름답지만… 사람이 감당할 빛은 아니었네요.,[BARK] 아크메이지 처치 직후
+CODEX,DLG_SYS_BARK_RNG_001,CHR-RNG-001,레인저,SHORT_SFX,cold_resolve,IN_PERSON,바람 방향 좋네. 저 틈새로 하나 꽂아볼까.,[BARK] 레인저 전투 개시
+CODEX,DLG_SYS_BARK_RNG_003,CHR-RNG-001,레인저,SHORT_SFX,calm_weary,IN_PERSON,끝났어. 다친 데 없으면 바로 다음으로 넘어가자.,[BARK] 레인저 처치 직후
+CODEX,DLG_SYS_REVIVE_001,NPC-HUB-004,리라,SHORT_SFX,urgent_shout,COMMS_CRYSTAL,동료가 성흔 경직 상태예요! 공명석 빛을 나눠 일으켜 주세요!,[BARK] 협동 파티 중 팀원 HP 0 빈사 상태 진입 시 부활 유도 콜
